@@ -1,0 +1,28 @@
+/* NAVIGATION STUFF GOES HERE  */
+body {
+    display: block;
+}
+
+nav {
+    height: auto;
+}
+
+header a, #navLinks > a {
+    display: none;
+}
+
+nav ul {
+    display: flex;
+    
+    li a {
+        border: none;
+        
+        &:hover {
+            color: $secondaryColor;
+        }
+    }
+}
+
+nav {
+    border-bottom: 1px solid $greyColor;
+}
